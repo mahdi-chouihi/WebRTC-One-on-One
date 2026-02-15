@@ -1,0 +1,14 @@
+{
+  "name": "video",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "ws": "^8.19.0"
+  }
+}
+
